@@ -1,0 +1,51 @@
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    color:white;
+}
+
+.hero button{
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.about,.contact{
+    padding:80px;
+    text-align:center;
+}
+
+.about{
+    background:#f4f4f4;
+}
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:black;
+    padding:15px 0;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:0;
+    padding:0;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.navbar a:hover{
+    color:yellow;
+}
